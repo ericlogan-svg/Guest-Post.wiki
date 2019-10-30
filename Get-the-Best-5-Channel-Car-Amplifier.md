@@ -6,7 +6,7 @@ So it is best that you try the 4 channel amps with a separate one and check whet
 
 Those who love listening to rock and roll and classical prefer a snap and kick in their low end frequency.
 
-The three top recommendations are the Rockville dB55, Rockford Fosgate R600X5 Prime, and the Pioneer GM-D9705. These are practically compatible with any car model and affordable.
+The three top recommendations are the **Rockville dB55, Rockford Fosgate R600X5 Prime, and the Pioneer GM-D9705.** These are practically compatible with any car model and affordable.
 
 These are two reasons why these are the top 3 recommended models that are available in the market today.
 

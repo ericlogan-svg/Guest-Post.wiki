@@ -15,3 +15,9 @@ To meet the growing demands in the business industry, Brother toner cartridges a
 ### History: 
 
 In 1908, the Brother Corporation started out as a sewing company in Nagayo, Japan. It was not until 1971 that the Brother Corporation began to produce printers and the matching printer cartridge. This shows that Brother Toner Cartridges have a long history. In almost every model produced by Brother, a single pass laser printing system is developed. The name speaks for itself. In just one motion, this single pass toner transfer system transfers all of the toner to the document. Thanks to the array of LEDs. Less energy is used the environmental impact of printing technologies are improved. By using the LEDs to transfer the toner, there are reduced moving parts to break or need maintenance as compared to technology used in traditional printers.
+
+### Bio
+
+**Save on printer toners such as Brother toner and HP toner for your office or home?**
+
+At [123ink.ie](https://www.123ink.ie/Toner-Cartridges/Brother/search-by-printer-model-p4021.html) you can buy cheap printer toner such as Brother toner and HP toner for your office or home, to be used in your Brother or HP printer. Brother toners are known for their high quality and reliability, and now you can source them for a cheap printer toner price.

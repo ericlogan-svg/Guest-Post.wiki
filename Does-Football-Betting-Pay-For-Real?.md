@@ -8,7 +8,7 @@ If you know what you are doing, football betting can be a fun venture that pays 
 
 It used to be more difficult to put a bet down on a football game. You had to either work with some sort of illegal entity or you had to be inconvenienced to go down and make a bet with a legitimate book. Now, you can get your football bets in without a whole lot of issue. 
 
-The internet has changed the way we do things for the better. 
+**The internet has changed the way we do things for the better. **
 
 There are tons of sites now that offer online football betting specially [UFABET](https://www.ufabetwins.net/) for the most part they are legitimate businesses that treat their players with lots of respect.
 
